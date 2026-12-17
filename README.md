@@ -5,8 +5,9 @@
 ![Weights & Biases](https://img.shields.io/badge/tracking-Weights_%26_Biases-eb6834)
 ![Hardware](https://img.shields.io/badge/runs_on-Apple_Silicon_(MPS)_%7C_CUDA-1baf7a)
 
-Code written between September 2025 and July 2026 and frozen since; the write-up was
-revised in September 2026 after the scoring bug below was found.
+Code written between September 2025 and July 2026 and frozen since, apart from one
+comment in `params.py` and one echo line in `upload_to_vm.sh` changed on 4 September
+2026; the write-up was revised in September 2026 after the scoring bug below was found.
 This README is a record of what it was, what worked, and what was wrong. Nothing here
 is being actively developed.
 
